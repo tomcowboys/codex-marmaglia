@@ -1,0 +1,106 @@
+[
+  {
+    "id": "prologo-orda",
+    "timelineIndex": 0,
+    "act": "Prologo",
+    "title": "L'Orda",
+    "location": "Albero Verde (a sud di Canto del Fiume)",
+    "coords": [2260, 1064],
+    "summary": "Rientrati dalla pattuglia, Krul, Orgrim e Leonar trovano Albero Verde in fiamme e sterminata, con la morte del mentore. Dopo il giuramento a Hoar suggellato dal sangue di Fenris, si infiltrano a Canto del Fiume, respingono l'avanguardia gnoll e salvano il Thane Arannis nella cittadella.",
+    "notes": [
+      "Giuramento di vendetta a Hoar sui resti di Albero Verde con segni malariti.",
+      "Scontro con hobgoblin nel chiostro e salvataggio di Arannis; Orgrim rincuora i soldati."
+    ]
+  },
+  {
+    "id": "atto-1-pt1-shadowdale",
+    "timelineIndex": 1,
+    "act": "Atto I — pt. 1",
+    "title": "L'orda a Shadowdale",
+    "location": "Shadowdale / Valli",
+    "coords": [2084, 1160],
+    "summary": "Tra veglie funebri, passaggi di testimone (liuto di Ozzie a Orgrim, mantello del leone bianco a Krul, armi di casata a Leonar) e la distruzione del ponte sul Tesh, il fronte si allarga tra le Valli e nascono i primi contatti con Serpi del Cormanthor e Flagelli della Marea.",
+    "notes": [
+      "Doni e promesse dopo l'assalto iniziale prima di risalire la pista dell'orda.",
+      "Prime alleanze operative nelle Valli per tracciare regia e rifornimenti."
+    ]
+  },
+  {
+    "id": "atto-1-pt2-accampamento",
+    "timelineIndex": 2,
+    "act": "Atto I — pt. 2",
+    "title": "L'accampamento nella Foresta",
+    "location": "Foresta del Cormanthor",
+    "coords": [2224, 1574],
+    "summary": "Dopo quattro giorni di marcia il gruppo individua il campo con lo stendardo dell'idra su cerchio verde. Orgrim si infiltra nelle caverne sotterranee, poi nello scontro con Idra, gnoll demoniaco e goblin stregone emerge il dispaccio che riapre la pista.",
+    "notes": [
+      "Infiltrazione di Orgrim e ricognizione sui presidi sotterranei.",
+      "Abbattimento dell'Idra insieme a Sergio «El Tiburón» e recupero del dispaccio."
+    ]
+  },
+  {
+    "id": "atto-2-sabotatori",
+    "timelineIndex": 3,
+    "act": "Atto II",
+    "title": "Sabotatori a Canto del Fiume",
+    "location": "Canto del Fiume",
+    "coords": [2260, 1064],
+    "summary": "Tra omicidi mirati, incendi su granaio e portone e indagini su farmacia e magazzini, Mah'do si unisce al gruppo. Durante la fuga dei sabotatori, El Tiburón e la Fratellanza stringono il cerchio intorno a lei.",
+    "notes": [
+      "Incontro con Mah'do e incarico di Goffredo sui sabotaggi.",
+      "Scontro finale della fase cittadina e tensione aperta con El Tiburón."
+    ]
+  },
+  {
+    "id": "atto-3-pt1-hillsfar",
+    "timelineIndex": 4,
+    "act": "Atto III — pt. 1",
+    "title": "Lavoro a Hillsfar",
+    "location": "Hillsfar (Mare della Luna)",
+    "coords": [2406, 1908],
+    "summary": "Sotto le mura color ruggine e i controlli del Falco Cremisi, il gruppo accetta l'ingaggio dei mercanti Valerian e Cassian per la rotta verso Thentia e recluta al porto la vecchia ciurma di Mah'do, incluso Vane.",
+    "notes": [
+      "Trattative tra banchine e taverne per la scorta del carico.",
+      "Imbarco sull'Esperanzia con la vecchia ciurma di Mah'do."
+    ]
+  },
+  {
+    "id": "atto-3-pt2-ammutinamento",
+    "timelineIndex": 5,
+    "act": "Atto III — pt. 2",
+    "title": "Ammutinamento",
+    "location": "Rotte del Mare della Luna (Esperanzia / Flagello)",
+    "coords": [2608, 2220],
+    "summary": "La traversata si spezza tra l'abbordaggio al Flagello e il tradimento di Vane, che squarcia le vele e fugge con l'Esperanzia e il carico, lasciando il gruppo a fare i conti con relitti, scogli e minacce dei Kuo-toa.",
+    "notes": [
+      "Scontro navale e ribaltamento degli equilibri con la ciurma.",
+      "Fuga di Vane con l'Esperanzia e naufragio verso la costa."
+    ]
+  },
+  {
+    "id": "atto-3-pt3-drago",
+    "timelineIndex": 6,
+    "act": "Atto III — pt. 3",
+    "title": "Il Drago",
+    "location": "Caverna marina (Mare della Luna)",
+    "coords": [2444, 2390],
+    "summary": "Nella grotta marina irrompe il drago blu Vaelzyr: tra i resti dello scrigno emergono il legame con Bane e la ceralacca verde. Il gruppo accetta il decreto del drago e sottopone Vane a Cerchio della Verità sulla spiaggia, facendo emergere il nome di Alistair Vance.",
+    "notes": [
+      "Patto/decreto forzato con Vaelzyr per sopravvivere nella caverna.",
+      "Interrogatorio di Vane sotto Cerchio della Verità e pista su Alistair Vance."
+    ]
+  },
+  {
+    "id": "atto-3-pt4-mulmaster",
+    "timelineIndex": 7,
+    "act": "Atto III — pt. 4",
+    "title": "Approdo a Mulmaster",
+    "location": "Molo del Sale, Mulmaster",
+    "coords": [2582, 2708],
+    "summary": "Sotto l'attacco di una testuggine dragona, Krul e Orgrim salgono con i rampini mentre Leonar centra il bersaglio con la balista. Il Flagello entra al Molo del Sale tra gli onori di Helga e Lord Malakor, ma scatta l'accusa di Vance su Garrick.",
+    "notes": [
+      "Abbattimento della testuggine dragona all'ingresso del porto.",
+      "Accoglienza di Helga e Malakor e mandato/richiesta su Garrick per lo scrigno."
+    ]
+  }
+]
