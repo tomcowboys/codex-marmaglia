@@ -137,6 +137,161 @@ async function loadParty() {
   }
 }
 
+let chroniclesCache = [];
+let activeChronicleAct = 'Tutti';
+
+function escapeHtml(str = '') {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function activateTab(tabName) {
+  const targetBtn = document.querySelector(`#menu button[data-tab="${tabName}"]`);
+  const targetTab = document.getElementById(`tab-${tabName}`);
+  if (!targetTab) return;
+
+  document.querySelectorAll('#menu button').forEach((b) => b.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach((t) => t.classList.remove('active'));
+
+  if (targetBtn) targetBtn.classList.add('active');
+  targetTab.classList.add('active');
+
+  if (tabName === 'map' && window.codexMap) {
+    setTimeout(() => window.codexMap.invalidateSize(), 50);
+  }
+}
+
+function jumpToTimelineIndex(index) {
+  activateTab('map');
+
+  if (typeof window.setTimelineIndex === 'function') {
+    window.setTimelineIndex(index);
+    return;
+  }
+  if (typeof window.goToTimelineStep === 'function') {
+    window.goToTimelineStep(index);
+    return;
+  }
+
+  const slider = document.querySelector('#timeline-slider, input[type="range"]');
+  if (slider) {
+    slider.value = String(index);
+    slider.dispatchEvent(new Event('input', { bubbles: true }));
+    slider.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+}
+
+function renderChronicles() {
+  const listEl = document.getElementById('chronicle-list');
+  const query = (document.getElementById('chronicle-search')?.value || '').trim().toLowerCase();
+  if (!listEl) return;
+
+  const filtered = chroniclesCache.filter((entry) => {
+    const matchesAct = activeChronicleAct === 'Tutti' || entry.act === activeChronicleAct;
+    const haystack = [
+      entry.act,
+      entry.title,
+      entry.location,
+      entry.summary,
+      ...(Array.isArray(entry.notes) ? entry.notes : [])
+    ]
+      .join(' ')
+      .toLowerCase();
+    return matchesAct && (!query || haystack.includes(query));
+  });
+
+  if (!filtered.length) {
+    listEl.innerHTML = '<p class="empty-state">Nessun capitolo corrisponde ai filtri.</p>';
+    return;
+  }
+
+  listEl.innerHTML = filtered
+    .map((entry) => {
+      const idx = Number.isInteger(entry.timelineIndex) ? entry.timelineIndex : 0;
+      const notesHtml = Array.isArray(entry.notes) && entry.notes.length
+        ? `<ul class="chronicle-notes">${entry.notes.map((n) => `<li>${escapeHtml(n)}</li>`).join('')}</ul>`
+        : '';
+
+      return `
+        <article class="chronicle-card" data-id="${escapeHtml(entry.id || '')}">
+          <header class="chronicle-head">
+            <span class="chronicle-meta">${escapeHtml(entry.act || '')}</span>
+            <h3>${escapeHtml(entry.title || '')}</h3>
+            <p class="chronicle-location">${escapeHtml(entry.location || '')}</p>
+          </header>
+          <p class="chronicle-summary">${escapeHtml(entry.summary || '')}</p>
+          ${notesHtml}
+          <div class="chronicle-actions">
+            <button type="button" class="btn-map" data-timeline-index="${idx}">
+              Vedi sulla mappa
+            </button>
+          </div>
+        </article>
+      `;
+    })
+    .join('');
+
+  listEl.querySelectorAll('[data-timeline-index]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const index = Number(btn.dataset.timelineIndex) || 0;
+      jumpToTimelineIndex(index);
+    });
+  });
+}
+
+async function loadChronicles() {
+  const listEl = document.getElementById('chronicle-list');
+  const filtersEl = document.getElementById('chronicle-filters');
+  const searchEl = document.getElementById('chronicle-search');
+  if (!listEl) return;
+
+  try {
+    const res = await fetch('data/chronicles.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    chroniclesCache = await res.json();
+  } catch (err) {
+    console.error('Errore caricamento chronicles.json:', err);
+    listEl.innerHTML = '<p class="empty-state">Impossibile caricare la cronaca.</p>';
+    return;
+  }
+
+  const acts = ['Tutti', ...new Set(chroniclesCache.map((item) => item.act).filter(Boolean))];
+
+  if (filtersEl) {
+    filtersEl.innerHTML = acts
+      .map(
+        (act) => `
+          <button
+            type="button"
+            class="filter-btn ${act === activeChronicleAct ? 'is-active' : ''}"
+            data-act="${escapeHtml(act)}"
+          >
+            ${escapeHtml(act)}
+          </button>
+        `
+      )
+      .join('');
+
+    filtersEl.addEventListener('click', (event) => {
+      const btn = event.target.closest('[data-act]');
+      if (!btn) return;
+      activeChronicleAct = btn.dataset.act;
+      filtersEl.querySelectorAll('.filter-btn').forEach((b) => {
+        b.classList.toggle('is-active', b === btn);
+      });
+      renderChronicles();
+    });
+  }
+
+  searchEl?.addEventListener('input', renderChronicles);
+  renderChronicles();
+}
+
+loadChronicles();
 loadParty();
 
 
