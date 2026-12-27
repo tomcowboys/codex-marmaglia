@@ -1,0 +1,141 @@
+[
+  {
+    "id": "krul",
+    "name": "Ser Krul",
+    "title": "Il Leone di Cristallo",
+    "role": "Paladino / Ciarlatano",
+    "alignment": "Caotico Buono",
+    "portrait": "assets/portraits/krul.webp",
+    "motto": "Avanti, anche quando il terreno cede.",
+    "gear": ["Mantello del Leone Bianco"],
+    "summary": "Autorità formale e forza d'urto della Marmaglia: un 'finto nobile' che regge il peso del comando in prima linea.",
+    "manifesto": {
+      "archetype": "Il Finto Nobile / Leone di Cristallo",
+      "alignment": "Caotico Buono",
+      "concept": "Si vende come un gran condottiero decaduto da un lignaggio illustre, gonfiando sempre imprese e titoli a suo favore. Non ha sangue nobile alle spalle, ma padroneggia la scena al punto da far credere a chi lo osserva di essere un vero vessillo. Non è un vigliacco: quando c'è da difendere i suoi o sfidare un tiranno, non arretra.",
+      "traits": [
+        "Il Sorriso Beffardo: È la firma che tradisce il gioco; mentre recita la parte del nobile offeso o del capitano solenne, quel ghigno sornione mostra che si sta divertendo a menare per il naso i potenti.",
+        "Carismatico, sfacciato e audace, capace di trattare da pari figure potenti senza piegarsi ai loro giochi."
+      ],
+      "aesthetics": "Portamento teatrale e 'finto', mantello di leone bianco (donatogli in segreto dal Thane Arannis nelle cripte di famiglia dopo il salvataggio nella cittadella), arma d'asta/alabarda e un'araldica da difendere a spada tratta.",
+      "personality_flaws": "Esagera sistematicamente la propria importanza, non rinuncia ai monologhi eroici (neanche a contratto) e rischia di restare incastrato nella sua stessa leggenda.",
+      "combat_style": "Impatto frontale e coreografia d'urto, alternando retorica spavalda e assalti diretti con totale sprezzo del pericolo.",
+      "secret": {
+        "dmOnly": true,
+        "text": "Dietro la maschera nobiliare non c'è alcun titolo autentico; restano inoltre il favore segreto con Arannis e la ricerca del cugino scomparso ad Albero Verde."
+      }
+    }
+  },
+    {
+    "id": "orgrim",
+    "name": "Orgrim Cantaferro",
+    "title": "La Verità ad Alto Volume",
+    "role": "Bardo del Valore",
+    "alignment": "Caotico Buono",
+    "portrait": "assets/portraits/orgrim.webp",
+    "motto": "La verità deve essere cantata. E se qualcuno prova a spegnerla, io alzo il volume.",
+    "gear": ["Rintocco", "Riverbero", "Eco", "Dissonanza"],
+    "summary": "Intrattenitore diretto e fatalista, trasforma ballate e assoli rock in un'arma contro chi riscrive la storia.",
+    "manifesto": {
+      "archetype": "Il Bardo Ribelle / Cronista ad Alto Volume",
+      "alignment": "Caotico Buono",
+      "concept": "Intrattenitore diretto e di compagnia: accende la taverna tra cori da pub, ironia tagliente e ballate storte, ma usa le canzoni per incrinare chi riscrive la storia, attaccare il potere e denunciare i soprusi. In passato studioso delle arti arcane e delle cronache dimenticate, ha scoperto una verità che il potere preferirebbe sepolta. Da allora viaggia di città in città, chitarra in spalla e spade al fianco, deciso a cantare ciò che altri vogliono far tacere.",
+      "traits": [
+        "Cinismo Idealista: Crede nella giustizia, ma sa che il mondo è sporco. Odia le menzogne e chi riscrive la storia. Disprezza la censura mascherata da ordine, è istintivamente avverso al potere costituito e alla tirannia. ",
+        "Simpatico il giusto, leale e fatalista (se deve andare male, meglio a volume alto).",
+        "Schierato con i deboli, sa che gli amici veri sono pochi e li difende senza pose inutili.",
+        "E' audace, diretto e carismatico, non teme il confronto verbale e fisico."
+      ],
+      "aesthetics": "Giacca di pelle nera, pelliccia bianca, stivali rinforzati. Il suo braccio meccanico è chiamato Rintocco. Combatte impugnando una spada corta chiamata Riverbero e una scimitarra chiamata Eco. Lo strumento musicale è il liuto infernale Dissonanza.",
+      "personality_flaws": "Tende a esporsi sul piano sociale — dice la verità scomoda al tavolo sbagliato o si fida un secondo di troppo di chi ha fatto il brindisi migliore.",
+      "combat_style": "Quando Orgrim lancia incantesimi le corde vibrano in melodie distorte, gli incanti esplodono come assoli rock, il suono è grezzo, potente, impossibile da ignorare. La sua magia urla a tutto volume. Quando combatte con le sue due spade ogni fendente segue il ritmo della musica e ogni passo è parte di una coreografia aggressiva.",
+      "secret": {
+        "dmOnly": true,
+        "text": "Orgrim è custode di una verità scomoda, emersa dai suoi studi arcani e storici. Non la espone come un’accusa diretta: la incorpora nelle canzoni, lasciando che chi ascolta tragga le proprie conclusioni."
+      }
+    }
+  },
+  {
+    "id": "leonar",
+    "name": "Leonar Mikael Vyncen Bonaroth",
+    "title": "Il Custode del Mito",
+    "role": "Ranger / Intendente",
+    "alignment": "Legale Neutrale",
+    "portrait": "assets/portraits/leonar.webp",
+    "motto": "Senza conti e senza leggenda, restano solo rovine.",
+    "gear": ["Retaggio di Monteluce","Fenris (lupo)"],
+    "summary": "Rampollo Monteluce e custode della leggenda della Marmaglia: tiene insieme i conti, l'immagine e il peso del passato.",
+    "manifesto": {
+      "archetype": "Il rampollo Monteluce / Custode del Mito",
+      "alignment": "Legale Neutrale",
+      "concept": "Non si limita a gestire i forzieri, i libri contabili e le necessità pratiche dell'accampamento: tiene il conto della 'gloria' di Krul con fervore quasi religioso. Figlio più giovane di una casata segnata dal dovere, riflettersi nella luce — anche falsa — del Capitano gli dà un peso e un nome che sente di dover custodire a ogni costo.",
+      "traits": [
+        "Umiltà Cerimoniale: Sa sporcarsi le mani (caccia, tracce, accampamento, conti), ma lo fa come un rito di servizio. Pulire un'arma o curare una razione ha per lui il peso di una liturgia, convinto che Krul si stia 'sacrificando' scendendo nel fango al suo fianco.",
+        "Disciplinato, affidabile, scrupoloso e pronto a scattare come cane da guardia della reputazione se qualcuno mette in dubbio lo stemma o il lignaggio di Krul.",
+        "Legato profondamente al suo compagno lupo Fenris"
+      ],
+      "aesthetics": "Eleganza sobria e pratica da casata, armi ancestrali del Retaggio di Monteluce, libri contabili gelosamente custoditi e la presenza costante del lupo bianco Fenris.",
+      "personality_flaws": "Sindrome dell'invisibilità/bisogno di legittimazione, permalosità cerimoniale di fronte agli affronti 'araldici' e tendenza a scambiare la fedeltà cieca per lucidità tattica.",
+      "combat_style": "Precisione, copertura e ordine — tiene le linee, sorveglia i fianchi con il tiro mirato e protegge tanto il perimetro quanto la cassa comune.",
+      "secret": {
+        "dmOnly": true,
+        "text": "Il peso del sangue e del dovere verso Goffredo e i fratelli di Monteluce, unito alla verità che Leonar non vuole ammettere: il 'Trono di Quarzo' che difende a spada tratta esiste più nella sua devozione che nella realtà."
+      }
+    }
+  },
+  {
+    "id": "mahdo",
+    "name": "Mah'do",
+    "title": "La Lama nel Buio",
+    "role": "Capitano Pirata",
+    "alignment": "Caotico Malvagio",
+    "portrait": "assets/portraits/mahdo.webp",
+    "motto": "Dove gli altri vedono polvere, c'è sempre qualcosa da recuperare.",
+    "gear": ["Scimitarra elfica", "Sussurro"],
+    "summary": "Quartiermastro pragmatica dal passato marinaro, riconoscibile per la gamba di legno e l'istinto da sopravvissuta.",
+    "manifesto": {
+      "archetype": "La Volpe di Mare / Quartiermastro",
+      "alignment": "Caotico Malvagio",
+      "concept": "Non ha pazienza per i titoli altisonanti né per le liturgie nobiliari: legge le rotte, le uscite secondarie, i debiti e le persone in un colpo d'occhio. Porta alla Marmaglia ciò che tiene in piedi la compagnia quando la retorica non basta più.",
+      "traits": [
+        "Pragmatismo Letale: Dove gli altri vedono polvere o cerimonia, lei vede risorse, vie di fuga e leve di pressione.",
+        "Fredda, reattiva, diretta, capace di reggere il ritmo tanto nei vicoli quanto all'abbordaggio.",
+        "Gamba di legno portata come marchio d'esperienza."
+      ],
+      "aesthetics": "Abiti scuri e funzionali da infiltrazione e mare, gamba di legno ben piantata sul ponte o sul fango, scimitarra elfica al fianco, Sussurro (la sua pistola finemente intarsiata d'osso di balena) e un arsenale d'emergenza (polvere, micce e attrezzi da ricognizione) sempre pronto.",
+      "personality_flaws": "Egoismo radicato (mette quasi sempre la propria pelle e il proprio tornaconto prima di qualsiasi ideale), diffidenza cronica, tendenza a tenersi una via di fuga personale e un passato ingombrante che rischia di trascinare il gruppo in guai non suoi.",
+      "combat_style": "Mobilità, agguati e precisione d'opportunità — alterna il colpo ravvicinato della scimitarra elfica al botto secco di Sussurro, colpendo dove la guardia è più bassa senza farne un dramma.",
+      "secret": {
+        "dmOnly": true,
+        "text": "I conti aperti con il suo passato sul mare, le vecchie lealtà tradite e il rischio legato alla Fratellanza."
+      }
+    }
+  },
+  {
+    "id": "eltiburon",
+    "name": "Sergio 'El Tiburon'",
+    "title": "La Pinna nel Porto",
+    "role": "Barbaro / Predatore del Mare",
+    "alignment": "Caotico Neutrale",
+    "portrait": "assets/portraits/eltiburon.webp",
+    "motto": "Non si discute con la marea: si decide solo chi resta a galla.",
+    "gear": ["Ascia Bipenne"],
+    "summary": "Un mercenario spietato, brutale quando serve, legato a un codice di branco e di Fratellanza più che alle leggi civili",
+    "manifesto": {
+      "archetype": "Mercenario senza scrupoli",
+      "alignment": "Caotico Neutrale",
+      "concept": "Non ha pazienza per le pose cavalleresche né per le cerimonie di corte: legge la stanza come una marea, fiuta chi è preda e chi è zavorra, e interviene quando il tavolo si ribalta.",
+      "traits": [
+        "Istinto da squalo: valuta alleanze, bottini e pericoli con freddezza carnivora.", 
+        "Diretto, tagliente, sprezzante verso le fanfaronate e pronto a far valere il peso della Fratellanza."
+      ],
+      "aesthetics": "Presenza massiccia e scura da pirata e predone, con spallaccio o protezioni dal taglio marino e ascia pesante.",
+      "personality_flaws": "Ruvidità impulsiva, diffidenza verso chi cambia bandiera e lealtà a compartimenti stagni che può trasformare un vecchio compagno d'armi in un bersaglio.",
+      "combat_style": "Pressione fisica, sfondamento e controllo del territorio: entra nel mucchio per spezzare le linee e costringere i nemici a scoprirsi.",
+      "secret": {
+        "dmOnly": true,
+        "text": "Il peso reale del suo legame con la Fratellanza e le vecchie rivendicazioni che lo spingono a incrociare di nuovo la rotta della Marmaglia."
+      }
+    }
+  }
+]

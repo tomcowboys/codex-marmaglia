@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Codex della Marmaglia</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Codex della Marmaglia</h1>
+    <nav id="menu">
+      <button data-tab="map" class="active">Mappa</button>
+      <button data-tab="party">PG</button>
+      <button data-tab="npcs">PNG</button>
+      <button data-tab="chronicle">Cronaca</button>
+      <button data-tab="relations">Relazioni</button>
+      <button data-tab="treasury">Tesoreria</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-map" class="tab active">
+      <div class="map-layout">
+        <div id="map"></div>
+        <aside class="panel">
+         <label for="timeline-slider">Linea temporale</label>
+          <div class="timeline-controls">
+            <button type="button" id="timeline-play" class="timeline-btn" aria-pressed="false">▶ Play</button>
+            <span id="timeline-counter" class="timeline-counter">1 / 8</span>
+          </div>
+          <input id="timeline-slider" class="timeline-slider" type="range" min="0" max="0" value="0" />
+          <div id="stage-info">Caricamento tappe...</div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="tab-party" class="tab">
+      <div class="section-head">
+        <h2>Personaggi Giocanti</h2>
+        <p class="section-sub">La Marmaglia — ritratti, ruoli e ferri del mestiere.</p>
+      </div>
+      <div id="party-grid" class="roster-grid">Caricamento personaggi...</div>
+    </section>
+
+    <section id="tab-npcs" class="tab"><h2>PNG &amp; Fazioni</h2><p>Prossimo step: catalogo filtrabile.</p></section>
+    <section id="tab-chronicle" class="tab"><h2>Diario della Cronaca</h2><p>Prossimo step: timeline sessioni.</p></section>
+    <section id="tab-relations" class="tab"><h2>Mappa Relazionale</h2><p>Prossimo step: grafo per luoghi.</p></section>
+    <section id="tab-treasury" class="tab"><h2>Tesoreria &amp; Contratti</h2><p>Prossimo step: collegamento Google Fogli.</p></section>
+  </main>
+
+  <div id="manifesto-modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" data-close-modal aria-label="Chiudi">&times;</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>

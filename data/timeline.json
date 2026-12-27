@@ -1,0 +1,66 @@
+[
+  {
+    "id": "prologo-orda",
+    "act": "Prologo",
+    "title": "L'Orda",
+    "location": "Albero Verde (a sud di Canto del Fiume)",
+    "coords": [2260, 1064],
+    "summary": "Rientrati dalla pattuglia, Krul, Orgrim e Leonar trovano Albero Verde in fiamme e sterminata, con la morte del mentore Goffredo. Dopo il giuramento di sangue legato a Fenris e a Hoar, avvistano l'orda in marcia verso Canto del Fiume."
+  },
+  {
+    "id": "atto-1-pt1-shadowdale",
+    "act": "Atto I — pt. 1",
+    "title": "L'orda a Shadowdale",
+    "location": "Shadowdale / Valli",
+    "coords": [2084, 1160],
+    "summary": "Il fronte si allarga tra le Valli e i collegamenti minacciati dall'avanzata: tra cenere, allarmi e ricognizioni, emergono i primi segnali di una regia coordinata contro i centri abitati e le vie di rifornimento."
+  },
+  {
+    "id": "atto-1-pt2-accampamento",
+    "act": "Atto I — pt. 2",
+    "title": "L'accampamento nella Foresta",
+    "location": "Foresta del Cormanthor",
+    "coords": [2224, 1574],
+    "summary": "Dopo quattro giorni di marcia il gruppo individua il campo con lo stendardo dell'idra su cerchio verde. Orgrim si infiltra sotto mentite spoglie e scopre le caverne sotterranee presidiate da goblin, troll, uno gnoll demoniaco e uno stregone."
+  },
+  {
+    "id": "atto-2-sabotatori",
+    "act": "Atto II",
+    "title": "Sabotatori a Canto del Fiume",
+    "location": "Canto del Fiume",
+    "coords": [2260, 1064],
+    "summary": "Tra incendi mirati su granaio e portone, indagini e tensioni con El Tiburon e la Fratellanza, la Marmaglia fa quadrato in città e consolida il proprio assetto attorno al vessillo e ai compagni."
+  },
+  {
+    "id": "atto-3-pt1-hillsfar",
+    "act": "Atto III — pt. 1",
+    "title": "Lavoro a Hillsfar",
+    "location": "Hillsfar (Mare della Luna)",
+    "coords": [2406, 1908],
+    "summary": "Sotto le mura color ruggine e i controlli del Falco Cremisi, il gruppo si muove tra banchine, taverne di sussurri e contratti del Mare della Luna che aprono la rotta marittima."
+  },
+  {
+    "id": "atto-3-pt2-ammutinamento",
+    "act": "Atto III — pt. 2",
+    "title": "Ammutinamento",
+    "location": "Rotte del Mare della Luna (Esperanzia / Flagello)",
+    "coords": [2608, 2220],
+    "summary": "La traversata si spezza tra tradimenti, abbordaggi e spaccature con la ciurma: Vane abbandona la linea del gruppo e i conti sul carico e sulle lealtà vengono a galla in mare aperto."
+  },
+  {
+    "id": "atto-3-pt3-drago",
+    "act": "Atto III — pt. 3",
+    "title": "Il Drago",
+    "location": "Caverna marina (Mare della Luna)",
+    "coords": [2444, 2390],
+    "summary": "Nella grotta irrompe il drago blu Vaelzyr: tra i resti dello scrigno emerge la reliquia legata a Bane e un frammento con ceralacca verde. Il gruppo accetta il decreto del drago per salvare la pelle e recupera Vane sotto Cerchio della Verità sulla spiaggia."
+  },
+  {
+    "id": "atto-3-pt4-mulmaster",
+    "act": "Atto III — pt. 4",
+    "title": "Approdo a Mulmaster",
+    "location": "Molo del Sale, Mulmaster",
+    "coords": [2584, 2796],
+    "summary": "Sotto l'attacco di una testuggine dragona, Krul e Orgrim salgono sull'esemplare con i rampini mentre Leonar centra il bersaglio con la balista. Il Flagello entra al Molo del Sale tra gli onori di Helga e Malakor e l'accusa di Vance su Garrick."
+  }
+]
