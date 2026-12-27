@@ -10,7 +10,12 @@
     "notes": [
       "Giuramento di vendetta a Hoar sui resti di Albero Verde con segni malariti.",
       "Scontro con hobgoblin nel chiostro e salvataggio di Arannis; Orgrim rincuora i soldati."
-    ]
+    ],
+    "paragraphs": [
+      "Al rientro dalla pattuglia, Krul, Orgrim e Leonar trovano Albero Verde in fiamme e sterminata, segnata dalla morte del mentore e dal giuramento a Hoar legato a Fenris.",
+      "L'avanzata dell'orda spinge la Compagnia a muovere verso Canto del Fiume e a difendere la città dai primi urti."
+    ],
+    "npcs": ["Krul", "Orgrim", "Leonar", "Fenris", "Goffredo", "Thane Arannis"]
   },
   {
     "id": "atto-1-pt1-shadowdale",
@@ -23,7 +28,12 @@
     "notes": [
       "Doni e promesse dopo l'assalto iniziale prima di risalire la pista dell'orda.",
       "Prime alleanze operative nelle Valli per tracciare regia e rifornimenti."
-    ]
+    ],
+    "paragraphs": [
+      "Il fronte si allarga tra le Valli e i collegamenti minacciati dall'avanzata dell'orda, con ricognizioni sulle vie di rifornimento.",
+      "Tra cenere e allarmi emergono i primi segnali di una regia coordinata contro i centri abitati."
+    ],
+    "npcs": ["Krul", "Orgrim", "Leonar"]
   },
   {
     "id": "atto-1-pt2-accampamento",
@@ -36,7 +46,12 @@
     "notes": [
       "Infiltrazione di Orgrim e ricognizione sui presidi sotterranei.",
       "Abbattimento dell'Idra insieme a Sergio «El Tiburón» e recupero del dispaccio."
-    ]
+    ],
+    "paragraphs": [
+      "Dopo quattro giorni di marcia nella Foresta del Cormanthor, il gruppo individua il campo sotto lo stendardo dell'idra su cerchio verde.",
+      "Orgrim si infiltra sotto mentite spoglie e scopre le caverne sotterranee presidiate da goblin, troll, uno gnoll demoniaco e uno stregone; nella foresta Sergio «El Tiburón» combatte al fianco del gruppo contro l'Idra."
+    ],
+    "npcs": ["Krul", "Orgrim", "Leonar", "Sergio «El Tiburón»"]
   },
   {
     "id": "atto-2-sabotatori",
@@ -49,7 +64,12 @@
     "notes": [
       "Incontro con Mah'do e incarico di Goffredo sui sabotaggi.",
       "Scontro finale della fase cittadina e tensione aperta con El Tiburón."
-    ]
+    ],
+    "paragraphs": [
+      "Tra incendi mirati su granaio e portone, indagini e tensioni in città, la Marmaglia fa quadrato attorno al vessillo e ai compagni.",
+      "A Canto del Fiume Sergio «El Tiburón» e la Fratellanza restano una presenza ambigua e minacciosa nei confronti di Mah'do."
+    ],
+    "npcs": ["Mah'do", "Sergio «El Tiburón»", "Goffredo"]
   },
   {
     "id": "atto-3-pt1-hillsfar",
@@ -62,7 +82,12 @@
     "notes": [
       "Trattative tra banchine e taverne per la scorta del carico.",
       "Imbarco sull'Esperanzia con la vecchia ciurma di Mah'do."
-    ]
+    ],
+    "paragraphs": [
+      "Nei vicoli di Hillsfar il gruppo accetta l'ingaggio dei mercanti Valerian e Cassian per scortare il carico sull'Esperanzia verso Thentia.",
+      "Al porto viene reclutata anche parte della vecchia ciurma di Mah'do, tra cui Vane, aprendo la rotta sul Mare della Luna."
+    ],
+    "npcs": ["Valerian", "Cassian", "Garrick Zor-Thal", "Vane", "Mah'do"]
   },
   {
     "id": "atto-3-pt2-ammutinamento",
@@ -75,7 +100,12 @@
     "notes": [
       "Scontro navale e ribaltamento degli equilibri con la ciurma.",
       "Fuga di Vane con l'Esperanzia e naufragio verso la costa."
-    ]
+    ],
+    "paragraphs": [
+      "Al terzo giorno di navigazione il gruppo incrocia il Flagello del negromante Capitan Krusk; dopo l'abbattimento della nave, Vane volta le spalle e fugge sull'Esperanzia con il carico, finendo poi arenato sugli scogli dove i suoi uomini vengono catturati dai Kuo-toa.",
+      "Di fronte alle minacce di denuncia dei mercanti Valerian e Cassian, Leonar, Krul e Orgrim stringono un accordo segreto con il capitano Garrick Zor-Thal per scaricare i mercanti in un approdo sicuro e dileguarsi."
+    ],
+    "npcs": ["Vane", "Capitan Krusk", "Garrick Zor-Thal", "Valerian", "Cassian"]
   },
   {
     "id": "atto-3-pt3-drago",
@@ -88,7 +118,12 @@
     "notes": [
       "Patto/decreto forzato con Vaelzyr per sopravvivere nella caverna.",
       "Interrogatorio di Vane sotto Cerchio della Verità e pista su Alistair Vance."
-    ]
+    ],
+    "paragraphs": [
+      "Nella caverna marina il gruppo affronta il drago blu Vaelzyr, il cui soffio di fulmini incenerisce uno dei pirati legati di Vane e fonde uno scrigno di ferro piombato accanto all'oro, rivelando una pietra nera avvolta in catene d'argento annerito. Tra la cenere e le braci, Orgrim recupera un lembo di pergamena semi-bruciato con sigillo spezzato di ceralacca verde legato alla reliquia.",
+      "Krul ottiene un patto con Vaelzyr per proseguire, mentre sulla spiaggia Orgrim evoca un Cerchio della Verità su Vane in cambio della vita fino a Mulmaster: il pirata rivela che la chiave al collo di Alistair Vance appartiene al mercante che custodiva e muoveva la pietra nera. A bordo Garrick convoca il gruppo per i registri incompleti e la tensione esplode quando Vance chiede di ispezionare anche i bagagli del gruppo."
+    ],
+    "npcs": ["Vaelzyr", "Vane", "Orgrim", "Krul", "Leonar", "Alistair Vance", "Garrick Zor-Thal"]
   },
   {
     "id": "atto-3-pt4-mulmaster",
@@ -97,10 +132,15 @@
     "title": "Approdo a Mulmaster",
     "location": "Molo del Sale, Mulmaster",
     "coords": [2582, 2708],
-    "summary": "Sotto l'attacco di una testuggine dragona, Krul e Orgrim salgono con i rampini mentre Leonar centra il bersaglio con la balista. Il Flagello entra al Molo del Sale tra gli onori di Helga e Lord Malakor, ma scatta l'accusa di Vance su Garrick.",
+    "summary": "Sotto l'attacco di una testuggine dragona, Krul e Orgrim salgono sull'esemplare con i rampini mentre Leonar centra il bersaglio con la balista. Il Flagello entra al Molo del Sale tra gli onori di Helga e Lord Malakor, ma scatta l'accusa di Vance su Garrick.",
     "notes": [
       "Abbattimento della testuggine dragona all'ingresso del porto.",
       "Accoglienza di Helga e Malakor e mandato/richiesta su Garrick per lo scrigno."
-    ]
+    ],
+    "paragraphs": [
+      "All'ingresso del porto una testuggine dragona attacca il Flagello: Leonar ricarica la balista di prua e scaglia tre dardi mentre Krul e Orgrim martellano la bestia dall'alto, costringendola a ritirarsi con l'albero maestro spezzato ma il vessillo della Compagnia del Leone di Cristallo ancora alto.",
+      "Al Molo del Sale l'huscarl Helga «Ascia Marina» ringrazia il gruppo, mentre Lord Malakor della Gilda degli Armatori offre attracco coperto e un invito ufficiale. Subito dopo Caelen ordina a Helga di prendere in consegna Garrick Zor-Thal per la denuncia formale di Alistair Vance sullo scrigno mancante, aprendo il confronto verso la Loggia dei Giuramenti e il Peccato dell'Ammiraglio."
+    ],
+    "npcs": ["Helga «Ascia Marina»", "Lord Malakor", "Caelen", "Alistair Vance", "Garrick Zor-Thal", "Morwena"]
   }
 ]

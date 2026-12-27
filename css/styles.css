@@ -682,3 +682,40 @@ input[type="range"] {
   border: 1px dashed rgba(212, 175, 55, 0.25);
   border-radius: 8px;
 }
+
+/* === Modale Cronaca === */
+.chronicle-modal-head {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.chronicle-modal-head h2 {
+  margin: 4px 0 6px;
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.chronicle-modal-body {
+  max-width: 68ch;
+  line-height: 1.7;
+  color: var(--text-main, #e6dcc8);
+}
+
+.chronicle-modal-body p {
+  margin: 0 0 14px;
+}
+
+.chronicle-modal-body h4 {
+  margin: 18px 0 8px;
+  font-family: 'Cinzel', Georgia, serif;
+  color: var(--gold, #d4af37);
+}
+
+.chronicle-modal-body ul {
+  margin: 0 0 14px;
+  padding-left: 20px;
+}
+
+.chronicle-modal-body li + li {
+  margin-top: 6px;
+}

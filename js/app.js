@@ -212,6 +212,7 @@ function renderChronicles() {
   listEl.innerHTML = filtered
     .map((entry) => {
       const idx = Number.isInteger(entry.timelineIndex) ? entry.timelineIndex : 0;
+      const cacheIndex = chroniclesCache.indexOf(entry);
       const notesHtml = Array.isArray(entry.notes) && entry.notes.length
         ? `<ul class="chronicle-notes">${entry.notes.map((n) => `<li>${escapeHtml(n)}</li>`).join('')}</ul>`
         : '';
@@ -226,6 +227,9 @@ function renderChronicles() {
           <p class="chronicle-summary">${escapeHtml(entry.summary || '')}</p>
           ${notesHtml}
           <div class="chronicle-actions">
+            <button type="button" class="btn-map" data-chronicle-index="${cacheIndex}">
+              Leggi diario
+            </button>
             <button type="button" class="btn-map" data-timeline-index="${idx}">
               Vedi sulla mappa
             </button>
@@ -239,6 +243,14 @@ function renderChronicles() {
     btn.addEventListener('click', () => {
       const index = Number(btn.dataset.timelineIndex) || 0;
       jumpToTimelineIndex(index);
+    });
+  });
+
+  listEl.querySelectorAll('[data-chronicle-index]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const cacheIndex = Number(btn.dataset.chronicleIndex);
+      const entry = chroniclesCache[cacheIndex];
+      if (entry) openChronicleModal(entry);
     });
   });
 }
@@ -289,6 +301,60 @@ async function loadChronicles() {
 
   searchEl?.addEventListener('input', renderChronicles);
   renderChronicles();
+}
+
+function openChronicleModal(entry) {
+  const modal = document.getElementById('manifesto-modal');
+  const content = document.getElementById('modal-content');
+  if (!modal || !content || !entry) return;
+
+  const paragraphs = Array.isArray(entry.paragraphs) && entry.paragraphs.length
+    ? entry.paragraphs
+    : [entry.summary].filter(Boolean);
+
+  const notes = Array.isArray(entry.notes) ? entry.notes : [];
+  const npcs = Array.isArray(entry.npcs) ? entry.npcs : [];
+  const timelineIdx = Number.isInteger(entry.timelineIndex) ? entry.timelineIndex : 0;
+
+  content.innerHTML = `
+    <div class="chronicle-modal-head">
+      <span class="chronicle-meta">${escapeHtml(entry.act || '')}</span>
+      <h2 id="modal-title">${escapeHtml(entry.title || '')}</h2>
+      <p class="chronicle-location">${escapeHtml(entry.location || '')}</p>
+    </div>
+
+    <div class="chronicle-modal-body">
+      ${paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+
+      ${notes.length ? `
+        <h4>Note chiave</h4>
+        <ul>${notes.map((n) => `<li>${escapeHtml(n)}</li>`).join('')}</ul>
+      ` : ''}
+
+      ${npcs.length ? `
+        <div class="char-tags" style="margin-top: 14px;">
+          ${npcs.map((name) => `<span class="char-tag">${escapeHtml(name)}</span>`).join('')}
+        </div>
+      ` : ''}
+
+      <div class="chronicle-actions" style="margin-top: 20px;">
+        <button type="button" class="btn-map" id="modal-jump-map">
+          Vedi sulla mappa
+        </button>
+      </div>
+    </div>
+  `;
+
+  const jumpBtn = document.getElementById('modal-jump-map');
+  if (jumpBtn) {
+    jumpBtn.addEventListener('click', () => {
+      closeManifesto();
+      jumpToTimelineIndex(timelineIdx);
+    });
+  }
+
+  modal.classList.remove('hidden');
+  modal.setAttribute('aria-hidden', 'false');
 }
 
 loadChronicles();
