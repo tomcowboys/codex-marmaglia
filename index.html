@@ -45,7 +45,22 @@
       <div id="party-grid" class="roster-grid">Caricamento personaggi...</div>
     </section>
 
-    <section id="tab-npcs" class="tab"><h2>PNG &amp; Fazioni</h2><p>Prossimo step: catalogo filtrabile.</p></section>
+    <section id="tab-npcs" class="tab" aria-label="PNG e Fazioni">
+      <div class="section-head">
+        <h2>PNG &amp; Fazioni</h2>
+        <p class="section-sub">Alleati, mercanti, fazioni e minacce incrociate lungo la rotta.</p>
+      </div>
+      <div class="chronicle-toolbar">
+        <div id="npc-filters" class="filter-bar" role="group" aria-label="Filtra attitudini"></div>
+        <input
+          id="npc-search"
+          type="search"
+          placeholder="Cerca nome, fazione, ruolo o luogo..."
+          aria-label="Cerca tra i PNG"
+        />
+      </div>
+      <div id="npc-list" class="chronicle-list"></div>
+    </section>
     
     <section id="tab-chronicle" class="tab" aria-label="Cronaca">
       <div class="chronicle-toolbar">

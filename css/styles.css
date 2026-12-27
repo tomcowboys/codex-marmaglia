@@ -719,3 +719,101 @@ input[type="range"] {
 .chronicle-modal-body li + li {
   margin-top: 6px;
 }
+
+/* === Badge PNG & Fazioni === */
+.npc-badge {
+  display: inline-block;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(224, 169, 56, 0.35);
+  color: var(--gold-bright, #f2c357);
+  background: rgba(224, 169, 56, 0.12);
+  margin-bottom: 6px;
+}
+
+.npc-badge--ally {
+  color: #86efac;
+  border-color: rgba(74, 222, 128, 0.45);
+  background: rgba(34, 197, 94, 0.14);
+}
+
+.npc-badge--hostile {
+  color: #fca5a5;
+  border-color: rgba(201, 59, 43, 0.65);
+  background: rgba(201, 59, 43, 0.18);
+}
+
+.npc-badge--ambiguous {
+  color: #fde68a;
+  border-color: rgba(224, 169, 56, 0.55);
+  background: rgba(224, 169, 56, 0.16);
+}
+
+.npc-badge--neutral {
+  color: #93c5fd;
+  border-color: rgba(59, 130, 246, 0.5);
+  background: rgba(59, 130, 246, 0.14);
+}
+
+/* === Ritratti PNG (Card + Modale) === */
+.npc-head-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.npc-head-text {
+  min-width: 0;
+}
+
+.npc-avatar {
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 2px solid rgba(224, 169, 56, 0.65);
+  background: #0b0d11;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+.npc-modal-head {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 18px;
+  align-items: start;
+  margin-bottom: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.npc-modal-portrait {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 18%;
+  border-radius: 6px;
+  border: 1px solid rgba(224, 169, 56, 0.45);
+  background: #0b0d11;
+}
+
+.npc-modal-head h2 {
+  margin: 4px 0 6px;
+  font-family: 'Cinzel', Georgia, serif;
+  color: var(--gold-bright, #f2c357);
+}
+
+@media (max-width: 640px) {
+  .npc-modal-head {
+    grid-template-columns: 1fr;
+  }
+
+  .npc-modal-portrait {
+    max-width: 170px;
+  }
+}

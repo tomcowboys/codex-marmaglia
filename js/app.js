@@ -357,6 +357,180 @@ function openChronicleModal(entry) {
   modal.setAttribute('aria-hidden', 'false');
 }
 
+let npcsCache = [];
+let activeNpcAttitude = 'Tutti';
+
+function openNpcModal(npc) {
+  const modal = document.getElementById('manifesto-modal');
+  const content = document.getElementById('modal-content');
+  if (!modal || !content || !npc) return;
+
+  const portraitHtml = npc.portrait
+    ? `<img
+         class="npc-modal-portrait"
+         src="${escapeHtml(npc.portrait)}"
+         alt="${escapeHtml(npc.name || 'PNG')}"
+         onerror="this.style.display='none'"
+       />`
+    : '';
+
+  content.innerHTML = `
+    <div class="${npc.portrait ? 'npc-modal-head' : 'chronicle-modal-head'}">
+      ${portraitHtml}
+      <div>
+        <span class="npc-badge ${getNpcBadgeClass(npc.attitude)}">${escapeHtml(npc.attitude || 'PNG')}</span>
+        <h2 id="modal-title">${escapeHtml(npc.name || '')}</h2>
+        <p class="chronicle-location">${escapeHtml(npc.role || '')}</p>
+      </div>
+    </div>
+
+    <div class="chronicle-modal-body">
+      <div class="char-tags" style="margin-bottom: 14px;">
+        ${npc.faction ? `<span class="char-tag">Fazione: ${escapeHtml(npc.faction)}</span>` : ''}
+        ${npc.location ? `<span class="char-tag">Luogo: ${escapeHtml(npc.location)}</span>` : ''}
+        ${npc.status ? `<span class="char-tag">Stato: ${escapeHtml(npc.status)}</span>` : ''}
+      </div>
+
+      <p>${escapeHtml(npc.summary || '')}</p>
+    </div>
+  `;
+
+  modal.classList.remove('hidden');
+  modal.setAttribute('aria-hidden', 'false');
+}
+
+function getNpcBadgeClass(attitude = '') {
+  const value = attitude.toLowerCase();
+  if (value.includes('alleat')) return 'npc-badge--ally';
+  if (value.includes('ostil')) return 'npc-badge--hostile';
+  if (value.includes('ambigu')) return 'npc-badge--ambiguous';
+  if (value.includes('neutr') || value.includes('minacc')) return 'npc-badge--neutral';
+  return '';
+}
+
+function renderNpcs() {
+  const listEl = document.getElementById('npc-list');
+  const query = (document.getElementById('npc-search')?.value || '').trim().toLowerCase();
+  if (!listEl) return;
+
+  const filtered = npcsCache.filter((npc) => {
+    const matchesAttitude = activeNpcAttitude === 'Tutti' || npc.attitude === activeNpcAttitude;
+    const haystack = [
+      npc.name,
+      npc.role,
+      npc.faction,
+      npc.location,
+      npc.status,
+      npc.attitude,
+      npc.summary
+    ]
+      .join(' ')
+      .toLowerCase();
+    return matchesAttitude && (!query || haystack.includes(query));
+  });
+
+  if (!filtered.length) {
+    listEl.innerHTML = '<p class="empty-state">Nessun PNG corrisponde ai filtri.</p>';
+    return;
+  }
+
+  listEl.innerHTML = filtered
+  .map((npc) => {
+    const cacheIndex = npcsCache.indexOf(npc);
+    const portraitHtml = npc.portrait
+      ? `<img
+           class="npc-avatar"
+           src="${escapeHtml(npc.portrait)}"
+           alt="${escapeHtml(npc.name || 'PNG')}"
+           loading="lazy"
+           onerror="this.style.display='none'"
+         />`
+      : '';
+
+    return `
+      <article class="chronicle-card" data-id="${escapeHtml(npc.id || '')}">
+        <header class="chronicle-head npc-head-row">
+          ${portraitHtml}
+          <div class="npc-head-text">
+            <span class="npc-badge ${getNpcBadgeClass(npc.attitude)}">${escapeHtml(npc.attitude || 'PNG')}</span>
+            <h3>${escapeHtml(npc.name || '')}</h3>
+            <p class="chronicle-location">${escapeHtml(npc.role || '')}</p>
+          </div>
+        </header>
+        <p class="chronicle-summary">${escapeHtml(npc.summary || '')}</p>
+        <div class="char-tags">
+          ${npc.faction ? `<span class="char-tag">${escapeHtml(npc.faction)}</span>` : ''}
+          ${npc.location ? `<span class="char-tag">${escapeHtml(npc.location)}</span>` : ''}
+          ${npc.status ? `<span class="char-tag">${escapeHtml(npc.status)}</span>` : ''}
+        </div>
+        <div class="chronicle-actions">
+          <button type="button" class="btn-map" data-npc-index="${cacheIndex}">
+            Dettagli
+          </button>
+        </div>
+      </article>
+    `;
+  })
+  .join('');
+
+  listEl.querySelectorAll('[data-npc-index]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const idx = Number(btn.dataset.npcIndex);
+      const npc = npcsCache[idx];
+      if (npc) openNpcModal(npc);
+    });
+  });
+}
+
+async function loadNpcs() {
+  const listEl = document.getElementById('npc-list');
+  const filtersEl = document.getElementById('npc-filters');
+  const searchEl = document.getElementById('npc-search');
+  if (!listEl) return;
+
+  try {
+    const res = await fetch('data/npcs.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    npcsCache = await res.json();
+  } catch (err) {
+    console.error('Errore caricamento npcs.json:', err);
+    listEl.innerHTML = '<p class="empty-state">Impossibile caricare i PNG.</p>';
+    return;
+  }
+
+  const attitudes = ['Tutti', ...new Set(npcsCache.map((item) => item.attitude).filter(Boolean))];
+
+  if (filtersEl) {
+    filtersEl.innerHTML = attitudes
+      .map(
+        (att) => `
+          <button
+            type="button"
+            class="filter-btn ${att === activeNpcAttitude ? 'is-active' : ''}"
+            data-attitude="${escapeHtml(att)}"
+          >
+            ${escapeHtml(att)}
+          </button>
+        `
+      )
+      .join('');
+
+    filtersEl.addEventListener('click', (event) => {
+      const btn = event.target.closest('[data-attitude]');
+      if (!btn) return;
+      activeNpcAttitude = btn.dataset.attitude;
+      filtersEl.querySelectorAll('.filter-btn').forEach((b) => {
+        b.classList.toggle('is-active', b === btn);
+      });
+      renderNpcs();
+    });
+  }
+
+  searchEl?.addEventListener('input', renderNpcs);
+  renderNpcs();
+}
+
+loadNpcs();
 loadChronicles();
 loadParty();
 
