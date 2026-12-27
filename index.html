@@ -46,8 +46,22 @@
     </section>
 
     <section id="tab-npcs" class="tab"><h2>PNG &amp; Fazioni</h2><p>Prossimo step: catalogo filtrabile.</p></section>
-    <section id="tab-chronicle" class="tab"><h2>Diario della Cronaca</h2><p>Prossimo step: timeline sessioni.</p></section>
+    
+    <section id="tab-chronicle" class="tab" aria-label="Cronaca">
+      <div class="chronicle-toolbar">
+        <div id="chronicle-filters" class="filter-bar" role="group" aria-label="Filtra atti"></div>
+          <input
+            id="chronicle-search"
+            type="search"
+            placeholder="Cerca luogo, PNG o evento..."
+            aria-label="Cerca nella cronaca"
+          />
+        </div>
+      <div id="chronicle-list" class="chronicle-list"></div>
+    </section>
+    
     <section id="tab-relations" class="tab"><h2>Mappa Relazionale</h2><p>Prossimo step: grafo per luoghi.</p></section>
+    
     <section id="tab-treasury" class="tab"><h2>Tesoreria &amp; Contratti</h2><p>Prossimo step: collegamento Google Fogli.</p></section>
   </main>
 
