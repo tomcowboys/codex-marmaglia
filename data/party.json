@@ -1,6 +1,6 @@
 [
   {
-    "id": "krul",
+    "id": "Krul",
     "name": "Ser Krul",
     "title": "Il Leone di Cristallo",
     "role": "Paladino / Ciarlatano",
@@ -27,7 +27,7 @@
     }
   },
     {
-    "id": "orgrim",
+    "id": "Orgrim",
     "name": "Orgrim Cantaferro",
     "title": "La Verità ad Alto Volume",
     "role": "Bardo del Valore",
@@ -56,7 +56,7 @@
     }
   },
   {
-    "id": "leonar",
+    "id": "Leonar",
     "name": "Leonar Mikael Vyncen Bonaroth",
     "title": "Il Custode del Mito",
     "role": "Ranger / Intendente",
@@ -84,7 +84,7 @@
     }
   },
   {
-    "id": "mahdo",
+    "id": "Mahdo",
     "name": "Mah'do",
     "title": "La Lama nel Buio",
     "role": "Capitano Pirata",
@@ -112,7 +112,7 @@
     }
   },
   {
-    "id": "eltiburon",
+    "id": "Eltiburon",
     "name": "Sergio 'El Tiburon'",
     "title": "La Pinna nel Porto",
     "role": "Barbaro / Predatore del Mare",
