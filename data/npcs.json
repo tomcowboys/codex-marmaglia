@@ -29,7 +29,7 @@
     "faction": "Mercanti di Hillsfar",
     "location": "Hillsfar / Mare della Luna",
     "status": "Vivi",
-    "attitude": "Ostili",
+    "attitude": "Ostile",
     "summary": "Raffinati committenti che hanno ingaggiato il gruppo per scortare il carico verso Thentia. Dopo il furto della nave da parte di Vane hanno minacciato di denunciarli."
   },
   {
@@ -73,7 +73,7 @@
     "faction": "Dominio del Drago",
     "location": "Caverna marina (Mare della Luna)",
     "status": "Vivo",
-    "attitude": "Neutrale / Minaccia",
+    "attitude": "Neutrale",
     "summary": "Colossale drago blu che ha fuso lo scrigno piombato rivelando la pietra nera incatenata. Ha stretto un patto con Krul lasciando passare il gruppo come suoi «occhi e orecchie»."
   },
   {
@@ -95,7 +95,7 @@
     "faction": "Autorità di Mulmaster",
     "location": "Molo del Sale, Mulmaster",
     "status": "Viva",
-    "attitude": "Alleata",
+    "attitude": "Alleato",
     "summary": "Ha ringraziato pubblicamente la Compagnia per l'impresa contro la testuggine dragona, ma si trova stretta tra l'ingerenza di Malakor e l'ordine di Caelen di fermare Garrick."
   },
   {
@@ -106,7 +106,7 @@
     "faction": "Autorità di Mulmaster",
     "location": "Mulmaster",
     "status": "Vivo",
-    "attitude": "Ambiguo",
+    "attitude": "Neutrale",
     "summary": "Sceso per primo dal Flagello per anticipare il protocollo, ha offerto attracco coperto al Molo del Sale e un invito ufficiale alla sede della Gilda."
   },
   {
@@ -117,7 +117,7 @@
     "faction": "Autorità di Mulmaster",
     "location": "Mulmaster",
     "status": "Vivo",
-    "attitude": "Ambiguo / Ostile",
+    "attitude": "Ostile",
     "summary": "Vicino al signore della città, usa la burocrazia come arma. Ha ordinato a Helga di prendere in consegna Garrick per portarlo davanti ai magistrati alla Loggia dei Giuramenti."
   },
   {
@@ -128,7 +128,7 @@
     "faction": "Mercanti di Thentia",
     "location": "Mulmaster",
     "status": "Viva",
-    "attitude": "Ambigua",
+    "attitude": "Neutrale",
     "summary": "Presenza silenziosa e ambigua a bordo durante la traversata verso Mulmaster, già attenta a chi non aveva interesse a toccare terra."
   }
 ]
